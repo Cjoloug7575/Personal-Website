@@ -1,0 +1,224 @@
+html {
+    box-sizing: border-box;
+}
+* {
+    box-sizing: inherit;
+}
+.main{
+    padding:1em;
+    border: double 4px black;
+    border-radius: 25px;
+    grid-area: main;
+    text-align:center;
+}
+#header img {
+    height: 300px;
+    width: 300px;
+    margin: 40px auto 20px;
+    display: block;
+    border-radius: 10px;
+    border-bottom: solid 4 px black;
+}
+body {
+    background-color: #faf2e400;
+    margin: 0 10%;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 100%;
+    background-image: url(p/Background.jpeg);
+    }
+h1 {
+    color: #d13c3c;
+    text-align: center;
+    font-family: serif;
+    font-weight: normal;
+    font-size: 1.5em;
+    text-transform: uppercase;
+    margin-top: 30px;
+}
+h2 {
+    color: #d13c3c;
+    font-size: 1em;
+    margin-top: 30px;
+    text-align: center;
+}
+
+
+button:hover{
+    color: #c700f2
+}
+
+/* new section that creates the overall form of my contact section*/
+#contact {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    flex-wrap: wrap;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 1em;
+    padding: 1em;
+}
+
+/* used to format each part of my contact section */
+section {
+    width: 240px;
+    padding: 1em;
+    background-color: #FFE8D4;
+    border: 2px solid #783F27;
+    border-radius: 0.5em;
+    display: flex;
+    flex-direction: column;
+}
+
+/* edits to the h2 in the section attribute*/
+section h2 {
+    margin-top: 0;
+    color: #783F27;
+}
+
+/* edits to the p in the section attribute */
+section p {
+    margin: 0.5em 0;
+    text-align: center;
+}
+
+
+/* section for follow buttons*/
+.follow {
+    background-color: #f21919;
+    color: #FFF;
+    padding: 0.5em;
+    text-align: center;
+    border-radius: 0.5em;
+    margin-top: auto;
+}
+
+/* some basic image formating settings */
+img{
+    width: 200px;
+    height: 200px;
+    margin: 1em 0;
+    border-radius: 0.5em;
+}
+
+/* used to create layout of homepage */
+#container {
+    display: grid;
+    grid-template-rows: auto min-height 5em;
+    grid-template-columns: minmax(25em, 1fr) 16em;
+    grid-template-areas:
+    "banner banner"
+    "main hours"
+    "footer footer";
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+    #about {
+        background-color: #f0f0f0;
+        padding: 30px;
+        border-radius: 8px;
+        margin-top: 40px;
+    }
+    nav {
+        background-color: #333;
+    }
+
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav li {
+        margin: 0 20px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 15px;
+        display: inline-block;
+    }
+
+    nav a:hover {
+        background-color: #444;
+        border-radius: 5px;
+    }
+
+    .flex-container {
+        display: flex;
+        gap: 20px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+
+    .column {
+        flex: 1;
+        min-width: 250px;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .column video {
+        width: 100%;
+        border-radius: 5px;
+    }
+    @media (max-width: 768px) {
+        .flex-container {
+        flex-direction: column;
+    }
+    }
+    video {
+        display: block;
+        margin: 20px auto;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+    }
+    footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 50px;
+    }
+    footer a {
+        color: #ccc;
+        text-decoration: none;
+    }
+    footer a:hover {
+        text-decoration: underline;
+    }
+
+    ul {
+        padding-left: 0;
+        list-style-type: none;
+        text-align: center;
+    }
+    ul li {
+        margin: 10px 0;
+    }
+
+    .adjust-li {
+        width: 30%;
+        margin: auto;
+        text-align: left;
+    }
+
+    .float-text {
+        display: flex;
+        margin-top: 20px;
+        align-items: center;
+    }
+
+
+
